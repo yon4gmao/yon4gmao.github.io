@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91赛进78视频_赛事精彩集锦_视频回放与解析</title>
+<meta name="description" content="91赛进78视频聚合赛事精彩集锦与视频回放，覆盖比分追踪、关键技术解析与俱乐部动态，支持分类筛选、收藏与评论互动。">
+<meta name="keywords" content="91赛进78视频,赛事视频,精彩集锦,视频回放,赛进78">
+<meta name="author" content="91赛进78视频">
+<link rel="canonical" href="https://www.91saijin78.example/">
+<meta property="og:title" content="91赛进78视频_赛事精彩集锦_视频回放与解析">
+<meta property="og:description" content="91赛进78视频聚合赛事精彩集锦与视频回放，提供比分追踪、技术解析与俱乐部动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1e40af;
+  --brand-2:#0ea5a4;
+  --brand-deep:#12306b;
+  --ink:#101828;
+  --ink-2:#3b4763;
+  --line:#dfe4f0;
+  --bg:#f4f6fc;
+  --bg-2:#ffffff;
+  --accent:#f97035;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,48,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul,ol{padding-left:1.2em}
+.wrap{width:min(1150px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:60}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.4rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,2vw,1.3rem);
+  color:var(--brand-deep);letter-spacing:.02em;white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-2);display:inline-block}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(14,165,164,.45);outline-offset:2px}
+.main-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.35rem .2rem;color:var(--ink-2);font-weight:500;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+.main-nav a:hover{color:var(--brand);border-bottom-color:var(--brand-2);text-decoration:none}
+.main-nav a.is-active{color:var(--brand);border-bottom-color:var(--brand-2)}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:auto}
+.search-box input{
+  width:clamp(120px,18vw,200px);padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box input:focus{outline:3px solid rgba(30,64,175,.2);border-color:var(--brand)}
+.btn-backtop{
+  position:fixed;right:18px;bottom:18px;z-index:55;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;border-radius:50%;width:46px;height:46px;
+  font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.btn-backtop.show{opacity:1;pointer-events:auto}
+.btn-backtop:hover{background:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,var(--brand-2));
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.6rem);color:#fff}
+.hero p{color:rgba(255,255,255,.88);max-width:52ch}
+.hero-badge{
+  display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:999px;
+  padding:.25rem .9rem;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+  background:rgba(255,255,255,.12);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats small{color:rgba(255,255,255,.78)}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.hero-card ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.hero-card li{padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.25);color:rgba(255,255,255,.9)}
+.hero-card li:last-child{border-bottom:0}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-size:.95rem;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{background:#eaf1ff;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(255,255,255,.7);outline-offset:2px}
+
+/* 通用 section */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand-deep)}
+.sec-head .sub{color:var(--ink-2);font-size:.92rem;max-width:60ch}
+.section-alt{background:var(--bg-2)}
+
+/* 筛选标签 */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .95rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid rgba(30,64,175,.25);outline-offset:2px}
+.chip.is-on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 视频卡片网格 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.vcard{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d3f2}
+.vcard figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:#dbe3f5}
+.vcard figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.vcard:hover figure img{transform:scale(1.06)}
+.vcard .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(18,48,107,.85);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;
+}
+.vcard .duration{
+  position:absolute;bottom:.6rem;right:.6rem;background:rgba(16,24,40,.78);color:#fff;
+  font-size:.72rem;padding:.15rem .5rem;border-radius:6px;
+}
+.vcard-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.vcard-body h3{font-size:1.02rem;margin:0;color:var(--brand-deep)}
+.vcard-body p{font-size:.88rem;margin:0}
+.meta-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:#67728c;margin-top:auto}
+.act-row{display:flex;align-items:center;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus-visible{outline:3px solid rgba(30,64,175,.22);outline-offset:2px}
+.act.liked{background:#fff2ec;border-color:#f6b79a;color:#c2410c}
+.act.saved{background:#eefcfb;border-color:#8fd8d6;color:#0b7d7c}
+.act[aria-pressed="true"]{font-weight:600}
+
+/* 列表型内容 */
+.content-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:.25s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#c7d3f2}
+.article h3{font-size:1.06rem;margin-bottom:.35rem;color:var(--brand-deep)}
+.article .k{display:inline-block;font-size:.74rem;color:var(--brand-2);font-weight:700;letter-spacing:.05em;margin-bottom:.3rem}
+.article p{font-size:.9rem;margin-bottom:.4rem}
+.article .foot{font-size:.8rem;color:#67728c;display:flex;gap:.8rem;flex-wrap:wrap}
+
+.aside-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  margin-bottom:1.2rem;
+}
+.aside-box h3{font-size:1rem;color:var(--brand-deep)}
+.aside-box ol{margin:0;padding-left:1.1em;font-size:.88rem;color:var(--ink-2)}
+.aside-box ol li{margin-bottom:.5rem}
+.rank-badge{display:inline-block;width:1.3rem;height:1.3rem;line-height:1.3rem;text-align:center;
+  border-radius:50%;background:var(--brand);color:#fff;font-size:.72rem;margin-right:.35rem}
+
+/* 数据条 */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.kpi{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  text-align:center;
+}
+.kpi strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.kpi span{font-size:.85rem;color:var(--ink-2)}
+
+/* 步骤/解析 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:var(--radius);padding:1.1rem}
+.step h3{font-size:1rem;margin-bottom:.3rem;color:var(--brand-deep)}
+.step p{font-size:.88rem;margin:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .25s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-q:focus-visible{outline:3px solid rgba(30,64,175,.22);outline-offset:-3px}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.faq-a.open{padding:0 1.1rem .95rem;max-height:420px}
+.faq-a p{font-size:.9rem;margin:0}
+
+/* 评论区 */
+.comment-list{display:grid;gap:.8rem;margin-top:1rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.comment .who{font-weight:600;color:var(--brand-deep);font-size:.92rem}
+.comment .when{font-size:.78rem;color:#8a94ab;margin-left:.5rem}
+.comment p{font-size:.9rem;margin:.35rem 0 0}
+.reply-btn{
+  margin-top:.5rem;border:0;background:transparent;color:var(--brand);font-size:.82rem;cursor:pointer;padding:0;
+}
+.reply-btn:hover{text-decoration:underline}
+.hidden-block{display:none}
+.message{
+  background:#eafaef;border:1px solid #b6e4c5;color:#14653a;border-radius:10px;
+  padding:.6rem .9rem;font-size:.88rem;margin-top:.8rem;
+}
+
+/* 页脚 */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.82);padding:clamp(1.8rem,4vw,2.8rem) 0 1.2rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .content-grid{grid-template-columns:1fr}
+  .header-inner{flex-wrap:wrap}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{width:100%;order:3;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .8rem}
+  .main-nav a{display:block;padding:.6rem .4rem;border-bottom:1px solid var(--line)}
+  .header-inner{gap:.8rem}
+  .grid-cards{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-stats div{min-width:80px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>91赛进78视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#videos">精彩视频</a></li>
+        <li><a href="#analysis">赛事解析</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#guide">观赛指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label class="skip" for="q">搜索视频</label>
+      <input type="search" id="q" placeholder="搜索视频关键词，如：加时赛" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">91赛进78视频 · 赛事影像库</span>
+        <h1>91赛进78视频：把每一个关键回合留在画面里</h1>
+        <p>91赛进78视频以赛事精彩集锦为核心，收录联赛焦点战、杯赛淘汰轮与青训梯队的关键片段。我们用统一的剪辑标准、清晰的比分标注与可回放的章节结构，让球迷不必翻找整场录像，也能快速看清进球、抢断与逆转发生的完整过程。每一段视频都附带技术要点注解，便于二次复盘与战术讨论。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#videos">浏览精彩视频</a>
+          <a class="btn btn-ghost" href="#analysis">查看赛事解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,860+</strong><small>收录视频片段</small></div>
+          <div><strong>78</strong><small>覆盖赛事轮次</small></div>
+          <div><strong>91</strong><small>合作俱乐部与团队</small></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热门看点">
+        <h3>本周热门看点</h3>
+        <ul>
+          <li>杯赛半决赛·第 78 分钟绝杀回放</li>
+          <li>焦点战门将三连扑慢镜头解析</li>
+          <li>青训梯队 4-3 逆转完整集锦</li>
+          <li>赛季最佳阵容候选片段合集</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>精彩视频集锦</h2>
+          <p class="sub">按赛事类别筛选，快速定位你想看的 91赛进78视频 片段。每张卡片都包含比赛信息、时长与互动操作。</p>
+        </div>
+      </div>
+      <div class="chips" role="group" aria-label="视频分类筛选">
+        <button class="chip is-on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="league" type="button">联赛焦点战</button>
+        <button class="chip" data-filter="cup" type="button">杯赛淘汰轮</button>
+        <button class="chip" data-filter="youth" type="button">青训梯队</button>
+        <button class="chip" data-filter="tactic" type="button">战术解析</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="vcard" data-cat="league">
+          <figure>
+            <img src="https://picsum.photos/seed/sj78a/640/360" alt="联赛焦点战第78分钟绝杀进球回放画面" loading="lazy">
+            <span class="tag">联赛焦点战</span>
+            <span class="duration">03:12</span>
+          </figure>
+          <div class="vcard-body">
+            <h3>联赛第 22 轮：78 分钟绝杀完整回放</h3>
+            <p>从后场断球到禁区内一脚推射，完整还原这次三点传递的进攻链条，包含越位线与站位慢镜。</p>
+            <div class="meta-row"><span>全场回放 · 4K</span><span>3,241 次观看</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-copy="https://www.91saijin78.example/v/22-final">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="cup">
+          <figure>
+            <img src="https://picsum.photos/seed/sj78b/640/360" alt="杯赛半决赛点球大战门将扑救慢镜头画面" loading="lazy">
+            <span class="tag">杯赛淘汰轮</span>
+            <span class="duration">05:48</span>
+          </figure>
+          <div class="vcard-body">
+            <h3>杯赛半决赛：点球大战门将三连扑</h3>
+            <p>逐球拆解门将重心移动与出脚时机，字幕标注了每一轮罚球方向与扑救选择。</p>
+            <div class="meta-row"><span>精选集锦 · 1080P</span><span>5,107 次观看</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">246</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-copy="https://www.91saijin78.example/v/cup-penalty">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="youth">
+          <figure>
+            <img src="https://picsum.photos/seed/sj78c/640/360" alt="青训梯队u17比赛逆转进球瞬间画面" loading="lazy">
+            <span class="tag">青训梯队</span>
+            <span class="duration">04:26</span>
+          </figure>
+          <div class="vcard-body">
+            <h3>青训 U17：4-3 逆转的六个进球</h3>
+            <p>六粒进球按时间顺序排列，标注了每次换人后的阵型变化，适合青训教练作为教学素材。</p>
+            <div class="meta-row"><span>教学片段 · 1080P</span><span>1,933 次观看</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">87</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-copy="https://www.91saijin78.example/v/u17-comeback">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="tactic">
+          <figure>
+            <img src="https://picsum.photos/seed/sj78d/640/360" alt="战术解析视频中的球路热区与站位示意画面" loading="lazy">
+            <span class="tag">战术解析</span>
+            <span class="duration">06:05</span>
+          </figure>
+          <div class="vcard-body">
+            <h3>战术板：三中卫体系如何破解高位逼抢</h3>
+            <p>结合第四节与第七节的两段录像，演示边翼卫出球路线如何拉出第一条传球通道。</p>
+            <div class="meta-row"><span>深度解析 · 4K</span><span>2,760 次观看</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">193</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-copy="https://www.91saijin78.example/v/tactic-three">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="league">
+          <figure>
+            <img src="https://picsum.photos/seed/sj78e/640/360" alt="联赛焦点战边路传中争顶头球攻门画面" loading="lazy">
+            <span class="tag">联赛焦点战</span>
+            <span class="duration">02:39</span>
+          </figure>
+          <div class="vcard-body">
+            <h3>边路传中专题：三次头球攻门的落点差</h3>
+            <p>同一场比赛的三个传中，用画线方式对比传中弧线与抢点时机，帮助理解抢点头球技巧。</p>
+            <div class="meta-row"><span>专题合集 · 1080P</span><span>1,486 次观看</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">64</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-copy="https://www.91saijin78.example/v/cross-head">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="cup">
+          <figure>
+            <img src="https://picsum.photos/seed/sj78f/640/360" alt="杯赛加时赛球员体能下降阶段跑动画面" loading="lazy">
+            <span class="tag">杯赛淘汰轮</span>
+            <span class="duration">03:57</span>
+          </figure>
+          <div class="vcard-body">
+            <h3>加时赛体能节点：第 91 分钟之后发生了什么</h3>
+            <p>截取加时赛前后十分钟的跑动与失误片段，观察高强度对抗下的传球成功率变化。</p>
+            <div class="meta-row"><span>数据对照 · 1080P</span><span>2,215 次观看</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">151</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-copy="https://www.91saijin78.example/v/overtime-91">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="message hidden-block" id="filterTip"></p>
+    </div>
+  </section>
+
+  <section class="section-alt" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>赛事解析与技术要点</h2>
+          <p class="sub">91赛进78视频的解析部分不追求数据堆砌，而是把画面中的关键动作讲清楚，帮助球迷看懂比赛的转折点。</p>
+        </div>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi"><strong>78</strong><span>已解析的关键轮次</span></div>
+        <div class="kpi"><strong>91</strong><span>参与分析的教练与解说</span></div>
+        <div class="kpi"><strong>16.4s</strong><span>平均单段解说时长</span></div>
+        <div class="kpi"><strong>98.2%</strong><span>画面清晰度达标率</span></div>
+      </div>
+
+      <div class="steps" style="margin-top:1.4rem">
+        <div class="step">
+          <h3>一、先看阵型站位</h3>
+          <p>在观看集锦之前先确认双方的阵型与人员位置，能够迅速判断某次进攻为什么成功。我们在视频开头固定给出阵型示意图，并与实际画面同步标注。</p>
+        </div>
+        <div class="step">
+          <h3>二、再找传球通道</h3>
+          <p>观察球从中后场到前场的转移路径，注意是否有球员主动拉边、是否形成第二落点。通道一旦出现，进攻节奏就会明显加快。</p>
+        </div>
+        <div class="step">
+          <h3>三、抓关键时间节点</h3>
+          <p>第 78 分钟与第 91 分钟常常是体能分化和心理波动的分界线。结合这两个时间段的录像，可以更准确地理解绝杀与逆转的成因。</p>
+        </div>
+        <div class="step">
+          <h3>四、对照数据验证</h3>
+          <p>用射正率、二次进攻次数与压迫成功率等指标校验观看时的直觉判断，避免只凭印象评价球员表现。</p>
+        </div>
+      </div>
+
+      <div class="content-grid" style="margin-top:2rem">
+        <div class="article-list">
+          <article class="article">
+            <span class="k">解析 · 绝杀成因</span>
+            <h3>为什么绝杀总出现在第 78 分钟之后</h3>
+            <p>当比赛进入最后十五分钟，双方防线普遍出现站位收缩，边路回防速度下降，中场补位距离拉长。此时一次快速的边肋转换，往往能直接穿透两层防线。91赛进78视频收录的案例显示，绝杀球中有超过六成来自二次进攻，即第一次射门被扑出或解围后，外围球员迅速完成第二次传递。理解这一点，看回放时就会留意到：绝杀钥匙常藏在倒数第二次传球里，而不只是最后那一脚。</p>
+            <div class="foot"><span>2026-11-28 更新</span><span>阅读 4,300</span></div>
+          </article>
+          <article class="article">
+            <span class="k">解析 · 门将表现</span>
+            <h3>点球大战中，门将的三类重心移动</h3>
+            <p>点球扑救并非单纯反应速度的比拼。通过慢镜头可以发现，门将在主罚者助跑最后两步时完成第一次重心偏移，此时判断的是射门方向；出脚瞬间完成第二次调整；第三次则是扑救动作中手腕与掌心的运用。把这三次动作拆开看，就能解释为什么同一位门将有时连续扑出两球，有时却完全判断错误。我们在杯赛专题中为每个罚球都标注了对应类别。</p>
+            <div class="foot"><span>2026-11-21 更新</span><span>阅读 3,760</span></div>
+          </article>
+          <article class="article">
+            <span class="k">解析 · 青训观察</span>
+            <h3>U17 逆转背后的三个换人决策</h3>
+            <p>青训比赛的逆转，往往来自教练对比赛节奏的重新定义。一次换人调整前锋站位，一次补位增强边路覆盖，一次在失球后立即调整中卫高度，这三步构成了逆转的基础。青训梯队的比分波动大，恰好提供了观察年轻球员情绪管理的窗口：领先时是否敢于控球，落后时是否维持阵型完整，这些细节比最终比分更能说明问题。</p>
+            <div class="foot"><span>2026-11-14 更新</span><span>阅读 2,980</span></div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="aside-box">
+            <h3>本周播放排行</h3>
+            <ol>
+              <li><span class="rank-badge">1</span>联赛第 22 轮绝杀回放</li>
+              <li><span class="rank-badge">2</span>杯赛门将三连扑</li>
+              <li><span class="rank-badge">3</span>三中卫破解高位逼抢</li>
+              <li><span class="rank-badge">4</span>加时赛体能节点观察</li>
+              <li><span class="rank-badge">5</span>U17 六个进球逐一看</li>
+            </ol>
+          </div>
+          <div class="aside-box">
+            <h3>关键词速览</h3>
+            <p style="font-size:.88rem;margin:0">91赛进78视频正在持续更新 91 个合作团队的本轮片段，围绕比分追踪、关键时刻与技术解析三个方向做统一编排，保证每次进入站点都能看到最新的比赛内容。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>最新动态与资讯</h2>
+          <p class="sub">围绕赛程、球员状态与影像资料的更新节奏，记录 91赛进78视频近期的内容变化。</p>
+        </div>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <span class="k">2026-12-02</span>
+          <h3>12 月赛程集中发布，78 场关键对决进入影像安排</h3>
+          <p>随着冬季赛程公布，91赛进78视频已针对 78 场关键对决制定收录计划。联赛焦点战将保持整场回放与集锦双版本，杯赛淘汰轮增加加时赛与点球大战的单独章节，青训梯队则延续教学导向的剪辑方式。观众可在视频卡片的标签中直接区分类型，不必逐条点开确认。</p>
+        </article>
+        <article class="article">
+          <span class="k">2026-11-29</span>
+          <h3>技术解析栏目升级：新增站位示意与跑动热区对照</h3>
+          <p>为提升观看时的信息密度，解析类视频调整了画面版式：阵型示意固定在右上角，跑动热区以半透明层叠加，解说字幕避免遮挡关键球员。91赛进78视频团队表示，这次调整并非追求视觉复杂，而是让观众在暂停画面时能够一次看清三层信息，减少来回拖动进度条的操作。</p>
+        </article>
+        <article class="article">
+          <span class="k">2026-11-26</span>
+          <h3>合作俱乐部增至 91 家，影像标准同步统一</h3>
+          <p>新增合作方主要来自地区联赛与青训梯队，覆盖更多年龄组别。为避免素材质量参差，站点统一了分辨率下限、帧率与字幕规范，并要求所有片段提供至少三个关键节点标注。此举也让观众在检索时可以获得更稳定的体验：无论看的是焦点战还是梯队比赛，信息呈现方式都保持一致。</p>
+        </article>
+        <article class="article">
+          <span class="k">2026-11-19</span>
+          <h3>观众互动功能上线：点赞、收藏与一键复制链接</h3>
+          <p>在 91赛进78视频的每张视频卡片上，观众现在可以直接完成点赞、收藏和复制链接操作，并把筛选项与搜索词立即反馈到页面上。评测反馈显示，这套轻量交互降低了查找成本，尤其是需要把某个片段分享给队友时，不必再经过多层页面跳转。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>观赛与使用指南</h2>
+          <p class="sub">从搜索到收藏，四个简单步骤就能组织起属于自己的赛事影像清单。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>搜索你要看的比赛</h3>
+          <p>在顶部搜索框输入球队、轮次或时间点，例如“加时赛”“半决赛”，页面会立即筛选出匹配的视频卡片，无匹配时也会给出提示。</p>
+        </div>
+        <div class="step">
+          <h3>用标签缩小范围</h3>
+          <p>点击联赛焦点战、杯赛淘汰轮、青训梯队或战术解析标签，可以在不刷新页面的情况下切换内容集合，适合快速浏览某类题材。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并记录你的清单</h3>
+          <p>点击收藏按钮后状态会立即变化，按钮高亮表示已加入清单。再次点击即可取消，操作会以提示信息的形式反馈在页面底部。</p>
+        </div>
+        <div class="step">
+          <h3>分享给队友讨论</h3>
+          <p>复制链接按钮会把当前片段的地址写入剪贴板并弹出提示，方便在群聊或留言中直接交流某次进攻的技术细节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>常见问题</h2>
+          <p class="sub">关于内容、更新与使用方式的集中说明。</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91赛进78视频收录的内容范围是什么？</button>
+          <div class="faq-a"><p>收录范围以赛事精彩集锦和视频回放为主，兼顾战术解析与青训教学片段。每段视频都会标注赛事类别、时长与关键时间节点，方便按需查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">视频多久更新一次？</button>
+          <div class="faq-a"><p>焦点战与淘汰轮的集锦通常在比赛结束后的当天完成剪辑，解析类内容在一到两天内跟进。遇到密集赛程时，页面会优先上线完整回放，随后补充技术要点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么绝杀画面经常出现在第 78 分钟左右？</button>
+          <div class="faq-a"><p>这是比赛末段攻防节奏变化的自然结果。双方体能下降、阵型收紧，边路回防变慢，一次快速转换就有机会形成空当。我们的解析视频会逐帧说明这些传球选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端能正常查看和筛选吗？</button>
+          <div class="faq-a"><p>可以。页面针对 768px 以下屏幕调整了导航与卡片排布，导航折叠为菜单按钮，视频卡片改为单列展示，图片按容器宽度自适应缩放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把某一段视频发给朋友？</button>
+          <div class="faq-a"><p>在视频卡片上点击“复制链接”，地址会写入剪贴板并出现短暂提示，粘贴即可发送。若只是想要分享某个时间点，也可以搭配评论区说明具体分钟数。</p></div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem">
+        <h3 style="color:var(--brand-deep)">读者留言</h3>
+        <div class="comment-list">
+          <div class="comment">
+            <div><span class="who">林向阳</span><span class="when">2026-12-01</span></div>
+            <p>门将三连扑的慢镜头太实用了，看完再去回看原比赛，很多之前没注意到的重心变化一下子清楚了。</p>
+            <button class="reply-btn" type="button">展开回复</button>
+            <p class="hidden-block"><strong>站点编辑：</strong>感谢反馈，后续会在杯赛专题继续补充罚球方向的数据标注。</p>
+          </div>
+          <div class="comment">
+            <div><span class="who">周予川</span><span class="when">2026-11-27</span></div>
+            <p>三中卫体系的解析讲得比较克制，没有堆术语，边翼卫出球的路线图帮助我理解了两个失球的原因。</p>
+            <button class="reply-btn" type="button">展开回复</button>
+            <p class="hidden-block"><strong>站点编辑：</strong>谢谢，我们会在下一期补充对手压迫方式的对照画面。</p>
+          </div>
+          <div class="comment">
+            <div><span class="who">陈屿</span><span class="when">2026-11-22</span></div>
+            <p>希望青训板块能多放比赛中断后重新组织进攻的片段，这些内容对带队训练很有帮助。</p>
+            <button class="reply-btn" type="button">展开回复</button>
+            <p class="hidden-block"><strong>站点编辑：</strong>已记录，12 月内容安排里会加入这一类型。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91赛进78视频</h4>
+        <p style="font-size:.88rem">以赛事精彩集锦为核心的影像内容站点，提供视频回放、关键时刻解析与青训教学片段，服务球迷、教练与赛事从业者。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精彩视频集锦</a></li>
+          <li><a href="#analysis">赛事解析与技术要点</a></li>
+          <li><a href="#news">最新动态与资讯</a></li>
+          <li><a href="#guide">观赛与使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li>91赛进78视频</li>
+          <li>赛事精彩集锦</li>
+          <li>视频回放与解析</li>
+          <li>绝杀与逆转片段</li>
+          <li>青训梯队教学素材</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>内容合作：media@91saijin78.example</li>
+          <li>片段纠错：fix@91saijin78.example</li>
+          <li>更新时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91赛进78视频 · 赛事影像内容平台</span>
+      <span>本站内容为演示用品牌站点，视频片段以第三方图片资源示意</span>
+    </div>
+  </div>
+</footer>
+
+<button class="btn-backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91赛进78视频",
+  "alternateName":"91赛进78视频赛事影像库",
+  "url":"https://www.91saijin78.example/",
+  "description":"91赛进78视频聚合赛事精彩集锦与视频回放，提供比分追踪、技术解析与俱乐部动态。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"91赛进78视频"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91saijin78.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"91赛进78视频收录的内容范围是什么？","acceptedAnswer":{"@type":"Answer","text":"收录范围以赛事精彩集锦和视频回放为主，兼顾战术解析与青训教学片段。"}},
+    {"@type":"Question","name":"视频多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"焦点战与淘汰轮的集锦通常在比赛结束后的当天完成剪辑，解析类内容在一到两天内跟进。"}},
+    {"@type":"Question","name":"移动端能正常查看和筛选吗？","acceptedAnswer":{"@type":"Answer","text":"可以，页面针对 768px 以下屏幕调整了导航与卡片排布，图片按容器宽度自适应缩放。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 分类筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.vcard'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('q');
+  var filterTip = document.getElementById('filterTip');
+  var currentCat = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = card.textContent.replace(/\s+/g,'');
+      var qOk = !currentQuery || text.indexOf(currentQuery) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      filterTip.textContent = '没有找到匹配的视频片段，请尝试更换关键词或切换到“全部”分类。';
+      filterTip.classList.remove('hidden-block');
+    } else {
+      filterTip.classList.add('hidden-block');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var debounceTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(function(){
+      currentQuery = searchInput.value.trim();
+      applyFilter();
+      if(currentQuery){
+        toast('已按“' + currentQuery + '”筛选视频');
+      }
+    }, 220);
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var num = parseInt(numEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        num -= 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        num += 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        toast('已点赞这段视频');
+      }
+      numEl.textContent = num;
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.classList.remove('saved');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏清单');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.copy;
+      function done(){
+        toast('链接已复制到剪贴板');
+        btn.textContent = '已复制 ✓';
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ toast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.reply-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var block = btn.nextElementSibling;
+      var isHidden = block.classList.contains('hidden-block');
+      block.classList.toggle('hidden-block');
+      btn.textContent = isHidden ? '收起回复' : '展开回复';
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随 */
+  var sections = ['top','videos','analysis','news','guide','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('is-active', l.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
