@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大地在线资源_大地在线资源平台_大地在线资源库</title>
+<meta name="description" content="大地在线资源是面向地理测绘与自然资源行业的一站式在线资源平台，提供数据资源、行业资讯、技术工具与案例解析。">
+<meta name="keywords" content="大地在线资源,大地在线资源平台,大地在线资源库,自然资源,测绘数据,遥感影像">
+<meta name="author" content="大地在线资源">
+<link rel="canonical" href="https://www.dadizaixian.com/">
+<meta property="og:title" content="大地在线资源_大地在线资源平台_大地在线资源库">
+<meta property="og:description" content="大地在线资源是面向地理测绘与自然资源行业的一站式在线资源平台，提供数据资源、行业资讯、技术工具与案例解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#155350;
+  --brand-light:#e6f2f1;
+  --accent:#d97b3a;
+  --accent-light:#fbeee3;
+  --ink:#1d2b2a;
+  --muted:#5a6c6a;
+  --line:#dbe6e5;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,83,80,.08);
+  --shadow-hover:0 14px 36px rgba(21,83,80,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3aa8a1);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,107,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.1rem;border-radius:10px;padding:.35rem .7rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-weight:600;color:var(--ink);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--brand-light);color:var(--brand-dark)}
+.site-nav a.active{box-shadow:inset 0 -2px 0 var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f5f3 0%,#f7fbfa 55%,#fdf6ef 100%);
+  padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(2.4rem,5vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-6vw;top:-8vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(31,111,107,.16),rgba(31,111,107,0) 68%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-light);color:#a4521b;font-weight:700;font-size:.82rem;
+  padding:.3rem .8rem;border-radius:999px;letter-spacing:.3px;
+}
+h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.3px}
+h1 .hl{color:var(--brand);background:linear-gradient(transparent 62%,rgba(31,111,107,.18) 62%)}
+.hero p.lead{color:var(--muted);font-size:1.03rem;margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,107,.3)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,111,107,.38)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{transform:translateY(-2px);color:var(--brand-dark);border-color:var(--brand)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.83rem;color:var(--muted)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);border:1px solid #fff;
+  transform:rotate(1.2deg);background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-caption{font-size:.82rem;color:var(--muted);padding:.65rem .9rem;border-top:1px solid var(--line)}
+
+/* section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.1rem;margin:0 0 .5rem;line-height:1.45}
+
+/* resource grid */
+.hero-banner{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin-bottom:1.6rem;border:1px solid var(--line);
+}
+.hero-banner img{width:100%;max-height:340px;object-fit:cover}
+
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-family:inherit;font-size:.88rem;
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,111,107,.28)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.45rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;min-width:190px;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa9a8}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfe0dd}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(21,83,80,.88);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0 0 .9rem}
+.meta{display:flex;gap:.8rem;font-size:.79rem;color:#7d8f8d;margin-top:auto;flex-wrap:wrap}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.75rem;margin-top:.75rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;color:var(--muted);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn.liked{background:#fdeceb;border-color:#f0bdb8;color:#c9473b}
+.icon-btn.saved{background:#fdf4e6;border-color:#e9cb9c;color:#a9631a}
+.empty-msg{grid-column:1/-1;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;text-align:center}
+
+/* split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:16/11}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--muted);font-size:.94rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.72rem;font-weight:800;
+  display:grid;place-items:center;
+}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.news-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.news-main .news-text{padding:1.2rem 1.3rem 1.4rem}
+.news-main .news-text h3{font-size:1.28rem}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-list li:hover{border-color:var(--brand);transform:translateX(4px)}
+.news-list time{font-size:.78rem;color:var(--accent);font-weight:700}
+.news-list a{display:block;font-weight:700;color:var(--ink);font-size:.95rem;margin:.15rem 0 .3rem}
+.news-list a:hover{color:var(--brand)}
+.news-list p{margin:0;color:var(--muted);font-size:.86rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:62em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;font-size:.98rem;
+  font-weight:700;color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.92rem}
+.faq-a p{margin:0 1.1rem 1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* cta band */
+.cta{
+  background:linear-gradient(140deg,var(--brand-dark),#1f6f6b 60%,#2f8d86);
+  color:#e8f3f2;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 44px rgba(21,83,80,.28);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#c8e3e0}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark)}
+.cta-score{display:flex;gap:1rem;flex-wrap:wrap}
+.cta-score .pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:.6rem .9rem;font-size:.85rem}
+.cta-score .pill strong{display:block;font-size:1.3rem;color:#fff}
+
+/* footer */
+.site-footer{background:#122b2a;color:#c3d8d6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a9c6c3;font-size:.9rem}
+.site-footer a:hover{color:#ffd9b8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer p{font-size:.9rem;color:#9db8b5;margin:0 0 .7rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8aa8a5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#122b2a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,43,42,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,94vw);
+  box-shadow:var(--shadow-hover);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal textarea{
+  width:100%;font-family:inherit;font-size:.9rem;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;min-height:110px;resize:vertical;color:var(--ink);
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(21,83,80,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:640px}
+  .news-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{display:none;width:100%;order:3}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem;padding-bottom:.6rem}
+  .site-nav a{padding:.65rem .8rem}
+  .header-inner{flex-wrap:wrap}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="mark">大</span>大地在线资源</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#resources">资源库</a></li>
+        <li><a href="#services">平台能力</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">自然资源 · 测绘地理信息 · 数据服务</span>
+      <h1>大地在线资源：让每一份<span class="hl">地理数据</span>都能被快速找到、放心使用</h1>
+      <p class="lead">大地在线资源聚焦国土空间规划、遥感影像、地形测绘与地理信息系统应用，将分散在各地的数据成果、技术文档与行业经验整合为统一的在线资源入口。无论是项目立项、外业踏勘还是成果验收，都可以在这里完成检索、比对与调用。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#resources">进入资源库 →</a>
+        <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+      </div>
+      <div class="hero-stats">
+        <div><strong>18,600+</strong><span>已收录资源条目</span></div>
+        <div><strong>240+</strong><span>合作单位与机构</span></div>
+        <div><strong>99.6%</strong><span>资源可用性监测</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://picsum.photos/seed/dadizaixian-hero/960/720" alt="大地在线资源平台展示的地形测绘与遥感影像数据成果" loading="lazy" width="960" height="720">
+      <figcaption class="hero-caption">平台持续收录地形测绘、遥感影像与国土空间数据成果，支持按区域与类型快速筛选。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Resource Library</span>
+      <h2>大地在线资源库：覆盖测绘、遥感与空间规划的核心条目</h2>
+      <p>资源库按用途划分为影像数据、测绘成果、规划资料与技术工具四类。可先通过标签筛选，再用关键词搜索精确定位，列表中已标注类别、更新时间与使用范围，方便快速判断是否符合当前项目需要。</p>
+    </div>
+
+    <div class="hero-banner">
+      <img src="https://picsum.photos/seed/dadizaixian-banner/1400/420" alt="大地在线资源库中的遥感影像与地形数据分类总览" loading="lazy" width="1400" height="420">
+    </div>
+
+    <div class="filters" role="group" aria-label="资源类型筛选">
+      <button class="chip active" data-filter="all" type="button">全部资源</button>
+      <button class="chip" data-filter="image" type="button">遥感影像</button>
+      <button class="chip" data-filter="survey" type="button">测绘成果</button>
+      <button class="chip" data-filter="plan" type="button">规划资料</button>
+      <button class="chip" data-filter="tool" type="button">技术工具</button>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索资源名称或用途…" aria-label="搜索资源">
+      </div>
+    </div>
+
+    <div class="cards" id="cardGrid">
+      <article class="card" data-type="image" data-keywords="遥感 影像 卫星 正射 高分">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r1/640/400" alt="亚米级遥感影像正射校正成果示例图" loading="lazy" width="640" height="400">
+          <span class="badge">遥感影像</span>
+        </div>
+        <div class="card-body">
+          <h3>亚米级遥感影像正射成果集</h3>
+          <p>覆盖重点城市群的亚米级卫星正射影像，已完成几何校正与匀色处理，可直接用于现状调查与变化监测。</p>
+          <div class="meta"><span>更新：2026-11</span><span>时效：近两年</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="128">♥ <span>128</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="survey" data-keywords="测绘 控制点 高程 水准 地形">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r2/640/400" alt="高程控制点与水准测量成果数据表" loading="lazy" width="640" height="400">
+          <span class="badge">测绘成果</span>
+        </div>
+        <div class="card-body">
+          <h3>区域高程控制点与水准成果</h3>
+          <p>整理后的高程控制点坐标与水准路线成果，含点位说明与观测精度信息，供地形测量与工程放样参考。</p>
+          <div class="meta"><span>更新：2026-10</span><span>范围：省级</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="96">♥ <span>96</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="plan" data-keywords="国土空间 规划 用地 分区 管控">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r3/640/400" alt="国土空间规划用地分区管控图则示意" loading="lazy" width="640" height="400">
+          <span class="badge">规划资料</span>
+        </div>
+        <div class="card-body">
+          <h3>县域国土空间用地分区图则</h3>
+          <p>以乡镇为单元的用地分区与管控要求汇编，包含指标说明与常见问题解释，适合规划编制初期参考。</p>
+          <div class="meta"><span>更新：2026-09</span><span>形式：图则+说明</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="74">♥ <span>74</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="tool" data-keywords="GIS 坐标转换 工具 批量 处理">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r4/640/400" alt="GIS坐标转换与批量数据处理工具界面" loading="lazy" width="640" height="400">
+          <span class="badge">技术工具</span>
+        </div>
+        <div class="card-body">
+          <h3>坐标转换与批量数据处理工具</h3>
+          <p>支持常用坐标系之间的转换与批量格式整理，附带参数模板与校验提示，减少重复劳动和人工录入误差。</p>
+          <div class="meta"><span>更新：2026-11</span><span>版本：3.2</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="156">♥ <span>156</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="image" data-keywords="无人机 航测 倾斜摄影 实景三维">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r5/640/400" alt="无人机倾斜摄影实景三维模型成果展示" loading="lazy" width="640" height="400">
+          <span class="badge">遥感影像</span>
+        </div>
+        <div class="card-body">
+          <h3>无人机倾斜摄影实景三维模型</h3>
+          <p>面向园区与重点区域的三维实景成果，模型已完成拼接与纹理优化，可用于方案比选与可视化汇报。</p>
+          <div class="meta"><span>更新：2026-08</span><span>精度：厘米级</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="112">♥ <span>112</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="survey" data-keywords="不动产 地籍 权属 测量 宗地">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r6/640/400" alt="地籍宗地图与不动产测绘成果资料" loading="lazy" width="640" height="400">
+          <span class="badge">测绘成果</span>
+        </div>
+        <div class="card-body">
+          <h3>地籍调查与宗地测量成果包</h3>
+          <p>含宗地界址点、面积计算与权属说明的规范化成果包，结构清晰，便于后续建库与权籍核查。</p>
+          <div class="meta"><span>更新：2026-07</span><span>规范：行业标准</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="88">♥ <span>88</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="tool" data-keywords="地形分析 坡度 坡向 三维 计算">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r7/640/400" alt="地形坡度坡向分析模块的可视化界面" loading="lazy" width="640" height="400">
+          <span class="badge">技术工具</span>
+        </div>
+        <div class="card-body">
+          <h3>地形坡度坡向分析模块</h3>
+          <p>基于高程数据快速生成坡度、坡向与剖面分析结果，输出图层可直接叠加到项目底图上查看。</p>
+          <div class="meta"><span>更新：2026-10</span><span>输出：图层</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="67">♥ <span>67</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="plan" data-keywords="村庄 规划 编制 导则 参考">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ddzx-r8/640/400" alt="村庄规划编制参考案例与导则文档封面" loading="lazy" width="640" height="400">
+          <span class="badge">规划资料</span>
+        </div>
+        <div class="card-body">
+          <h3>村庄规划编制参考案例集</h3>
+          <p>汇编多地村庄规划编制案例与经验总结，侧重用地布局与公共设施配置，附常见分歧的处理思路。</p>
+          <div class="meta"><span>更新：2026-06</span><span>数量：32 例</span></div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-base="53">♥ <span>53</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty-msg" id="emptyMsg" hidden>没有匹配的资源条目，请更换关键词或类别后重试。</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Platform Capability</span>
+      <h2>平台能力：从资源检索到成果调用的一条完整链路</h2>
+      <p>大地在线资源并不只提供下载链接，更强调资源与工作场景之间的衔接。以下四项能力构成平台日常使用的主体流程，也是用户反馈中使用频率最高的部分。</p>
+    </div>
+    <div class="split">
+      <img src="https://picsum.photos/seed/ddzx-services/900/620" alt="大地在线资源平台的数据检索与成果调用流程示意" loading="lazy" width="900" height="620">
+      <div>
+        <h3>统一检索与多维筛选</h3>
+        <p>平台为每一条资源建立了统一的元数据描述，包含采集时间、空间范围、坐标系、精度等级与使用限制。检索时可以同时叠加类别、区域与时间条件，系统会实时反馈匹配结果数量，避免在冗长列表中反复翻找。</p>
+        <ul class="checklist">
+          <li>关键词模糊匹配，支持同名资源自动聚合</li>
+          <li>按空间范围与时间窗口组合过滤，结果即时更新</li>
+          <li>每条资源标注精度等级与适用场景，减少误用</li>
+          <li>提供同类资源对比视图，便于横向评估</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Scene</span>
+      <h2>典型应用场景：这些工作都可以从大地在线资源开始</h2>
+      <p>不同岗位对资源的关注点差异很大。平台按照真实工作流程整理了四类高频场景，并针对每类场景预设了资源组合，减少从零开始筛选的时间成本。</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="thumb"><img src="https://picsum.photos/seed/ddzx-s1/640/400" alt="项目立项阶段使用遥感影像进行现状踏勘" loading="lazy" width="640" height="400"></div>
+        <div class="card-body">
+          <h3>项目立项与现状踏勘</h3>
+          <p>在方案成型之前，先借助近期影像与基本情况资料判断场地条件，确认范围边界与周边环境，为立项报告提供可靠依据。</p>
+          <div class="meta"><span>常用：影像 · 现状资料</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://picsum.photos/seed/ddzx-s2/640/400" alt="外业测量前进行控制点与高程资料准备" loading="lazy" width="640" height="400"></div>
+        <div class="card-body">
+          <h3>外业作业准备</h3>
+          <p>出发前核对已有控制点、高程基准与测区历史成果，避免重复布设与坐标体系不统一带来的返工问题。</p>
+          <div class="meta"><span>常用：控制点 · 高程成果</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://picsum.photos/seed/ddzx-s3/640/400" alt="规划设计阶段参考用地分区与规划图则" loading="lazy" width="640" height="400"></div>
+        <div class="card-body">
+          <h3>规划方案编制</h3>
+          <p>参考同类地区的规划图则与编制经验，比对用地指标与设施配置方式，让方案在合规性与可实施性之间取得平衡。</p>
+          <div class="meta"><span>常用：规划图则 · 案例集</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://picsum.photos/seed/ddzx-s4/640/400" alt="成果验收阶段进行数据质量核查与比对" loading="lazy" width="640" height="400"></div>
+        <div class="card-body">
+          <h3>成果验收与质量核查</h3>
+          <p>通过历史成果与规范要求进行交叉比对，快速定位边界偏差、属性缺漏与格式问题，提升验收环节的一次通过率。</p>
+          <div class="meta"><span>常用：成果包 · 校验工具</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Industry News</span>
+      <h2>行业资讯：测绘地理信息与自然资源领域近期动态</h2>
+      <p>资讯栏目持续跟踪数据更新、技术演进与政策变化，帮助使用者及时了解资源口径的调整，避免因版本不一致导致成果偏差。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news-main">
+        <img src="https://picsum.photos/seed/ddzx-news1/960/540" alt="自然资源数据更新与平台资源同步机制专题" loading="lazy" width="960" height="540">
+        <div class="news-text">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>多源数据同步机制升级，版本差异一目了然</h3>
+          <p>为减少重复采集与口径冲突，大地在线资源近期对资源同步机制进行了升级。新的版本标记方式会在条目上直接显示本次更新涉及的范围与字段，使用者无需逐条比对即可判断是否需要重新调用。同步延迟由原先的数小时压缩至分钟级，对于时效敏感的变化监测类项目，意义尤为直接。平台同时保留历史版本入口，便于追溯成果形成过程中的数据来源。</p>
+        </div>
+      </article>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-10-27">2026-10-27</time>
+          <a href="#resources">遥感影像处理流程趋于标准化，匀色与拼接质量提升</a>
+          <p>越来越多单位在影像入库前完成统一的辐射校正与匀色处理，使得不同来源影像在叠置分析时更易衔接。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-15">2026-09-15</time>
+          <a href="#resources">实景三维成果应用范围扩大，从展示走向工程分析</a>
+          <p>三维模型不再局限于汇报演示，在土方估算、视线分析与施工组织中的应用案例明显增多。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-06">2026-08-06</time>
+          <a href="#services">坐标体系统一成为跨区域项目协作的关键前提</a>
+          <p>多单位协同作业时，坐标系与高程基准的差异仍是返工主因，规范的转换说明文档价值进一步凸显。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-21">2026-07-21</time>
+          <a href="#faq">地籍调查成果入库规范细化，属性字段要求更明确</a>
+          <p>新一版入库要求对界址点编号与面积计算方式提出更细化的规定，成果整理时需提前确认模板版本。</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>需要更快拿到合适的资源组合？</h2>
+        <p>告诉我们项目类型、范围与时间要求，平台会整理一份可直接使用的资源清单与注意事项，帮助团队把精力放在分析本身，而不是反复试错。</p>
+        <div class="hero-actions">
+          <a class="btn btn-ghost" href="#contact">提交需求描述</a>
+          <button class="btn btn-primary" id="openReport" type="button">反馈资源建议</button>
+        </div>
+      </div>
+      <div class="cta-score">
+        <div class="pill"><strong>4.8</strong>平均满意度评分</div>
+        <div class="pill"><strong>2h</strong>需求响应中位时长</div>
+        <div class="pill"><strong>15+</strong>行业方向覆盖</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">FAQ</span>
+      <h2>常见问题：关于大地在线资源的使用与合规</h2>
+      <p>以下问题来自日常咨询中高频出现的疑问，点击标题即可展开查看完整说明。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平台上展示的资源可以直接用于项目成果吗？<span class="arrow">＋</span></button>
+        <div class="faq-a"><p>每条资源都会标注适用范围与使用限制。用于正式成果前请核对对应的精度等级、采集时间与坐标系，并按照项目要求完成必要的实地校核。平台提供的说明信息可以作为判断依据，但最终仍以项目主管单位的技术规定为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到想要的资源，有哪些排查方式？<span class="arrow">＋</span></button>
+        <div class="faq-a"><p>建议先清空类别筛选回到“全部资源”，再用范围更宽的关键词尝试，例如用地区名称或成果类型代替完整名称。若仍无结果，可通过页面下方的反馈入口提交需求，我们会记录并在后续更新中优先考虑补充。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">不同批次数据出现差异时应该如何处理？<span class="arrow">＋</span></button>
+        <div class="faq-a"><p>先确认采集时间与处理版本是否一致，再检查坐标系与高程基准的转换参数。若差异集中在边界或属性字段，通常与成果整理口径有关，建议以项目最新技术要求作为统一基准，并在成果说明中记录所采用的版本信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平台如何保证资源描述的准确性？<span class="arrow">＋</span></button>
+        <div class="faq-a"><p>资源入库前会进行字段完整性检查与抽样复核，重点核对空间范围、时间与精度标注。进入资源库后仍持续接受使用者反馈，出现描述偏差时会在核实后及时修订并标注更新记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">是否支持按团队项目集中管理常用资源？<span class="arrow">＋</span></button>
+        <div class="faq-a"><p>支持。项目团队可以将常用条目加入收藏，形成面向特定项目的资源清单，减少成员之间的重复检索。收藏状态仅作用于当前浏览器本地，切换设备后需要重新整理。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Contact</span>
+      <h2>合作与共建：欢迎把有价值的成果放进大地在线资源</h2>
+      <p>我们相信分散在各单位手中的成果只有被更多人看到，价值才能被充分释放。无论是一次完整的测绘项目成果，还是一套经实践检验的作业方法，都可以通过平台整理成规范条目，与更多同行共享。</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>合作方向</h3>
+        <p>一是资源共建，由数据持有方按照平台规范整理条目，平台负责审核与长期维护；二是专题共编，围绕特定区域或特定任务类型组织系列内容；三是技术交流，将工具与方法中的经验沉淀为可复用的说明文档。三种方式可以独立开展，也可以组合推进。</p>
+        <ul class="checklist">
+          <li>资源共建：按统一元数据规范提交条目，平台协助校核</li>
+          <li>专题共编：围绕区域或任务类型持续产出系列内容</li>
+          <li>技术交流：工具与方法经验整理为可复用的说明</li>
+          <li>长期维护：定期复核时效性，及时标注版本变更</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.4rem">
+          <button class="btn btn-primary" id="openSubmit" type="button">提交共建入口</button>
+        </div>
+      </div>
+      <img src="https://picsum.photos/seed/ddzx-contact/900/620" alt="团队成员共同整理大地在线资源条目与说明文档" loading="lazy" width="900" height="620">
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.8rem"><span class="mark">大</span>大地在线资源</div>
+        <p>大地在线资源是一个面向测绘地理信息与自然资源领域的一站式在线资源平台，持续收录影像数据、测绘成果、规划资料与技术工具，为行业工作者提供可靠的检索与参考入口。</p>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#resources">遥感影像</a></li>
+          <li><a href="#resources">测绘成果</a></li>
+          <li><a href="#resources">规划资料</a></li>
+          <li><a href="#resources">技术工具</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#services">平台能力</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作共建</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>资源使用请遵守相关规定</li>
+          <li>成果引用需标注来源版本</li>
+          <li>发现描述偏差可随时反馈</li>
+          <li>建议定期关注条目更新记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大地在线资源 · 保留所有权利</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈资源建议</h3>
+    <p>请描述希望补充的资源类型、范围或希望修正的描述问题，我们会纳入后续更新计划。</p>
+    <textarea id="reportText" placeholder="例如：希望补充某区域近两年的坡度分析成果…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="reportCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="reportSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">共建入口</h3>
+    <p>请留下成果类型与联系方式，平台会在两个工作日内回复共建流程与规范说明。</p>
+    <textarea id="submitText" placeholder="例如：一套县域地形测绘成果，联系方式：…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="submitCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="submitSend" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类筛选 + 关键词搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.getAttribute('data-type') === currentFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏状态切换 */
+  function bindButtons(){
+    document.querySelectorAll('.like-btn').forEach(function(btn){
+      if(btn.dataset.bound) return;
+      btn.dataset.bound = '1';
+      btn.addEventListener('click', function(){
+        var span = btn.querySelector('span');
+        var liked = btn.classList.toggle('liked');
+        var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+        span.textContent = liked ? base + 1 : base;
+        showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      });
+    });
+    document.querySelectorAll('.save-btn').forEach(function(btn){
+      if(btn.dataset.bound) return;
+      btn.dataset.bound = '1';
+      btn.addEventListener('click', function(){
+        var saved = btn.classList.toggle('saved');
+        btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏清单' : '已移出收藏清单');
+      });
+    });
+  }
+  bindButtons();
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗：反馈与共建 */
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('reportCancel').addEventListener('click', function(){ closeModal('reportModal'); });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var val = document.getElementById('reportText').value.trim();
+    if(val.length < 4){ showToast('请先填写具体的反馈内容'); return; }
+    document.getElementById('reportText').value = '';
+    closeModal('reportModal');
+    showToast('反馈已提交，感谢您的建议');
+  });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('submitCancel').addEventListener('click', function(){ closeModal('submitModal'); });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var val = document.getElementById('submitText').value.trim();
+    if(val.length < 4){ showToast('请先补充成果类型与联系方式'); return; }
+    document.getElementById('submitText').value = '';
+    closeModal('submitModal');
+    showToast('共建信息已提交，我们会尽快联系');
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    var pos = window.scrollY + 120, current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  onScroll();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大地在线资源",
+  "alternateName":"大地在线资源平台",
+  "url":"https://www.dadizaixian.com/",
+  "description":"大地在线资源是面向地理测绘与自然资源行业的一站式在线资源平台，提供数据资源、行业资讯、技术工具与案例解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"大地在线资源",
+    "url":"https://www.dadizaixian.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dadizaixian.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
